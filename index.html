@@ -673,7 +673,7 @@
 
             <div class="columns is-centered has-text-centered">
                 <div class="column">
-                    <img src="./static/images/experiments.png" alt="Main Experiment Results" class="section-image" style="max-width: 65%;" />
+                    <img src="./static/images/experiments.png" alt="Main Experiment Results" class="section-image" style="max-width: 35%;" />
                 </div>
             </div>
             <div class="columns is-centered has-text-centered">
@@ -934,9 +934,24 @@
             </div>
             <div class="columns is-centered has-text-centered">
                 <div class="column">
-                    <img src="./static/images/finetuning_examples_3B_1.png" alt="Fine-tuning Example 3B-1" class="two-column-image" />
-                    <img src="./static/images/finetuning_examples_3B_2.png" alt="Fine-tuning Example 3B-2" class="two-column-image" />
-                    <img src="./static/images/finetuning_examples_3B_4.png" alt="Fine-tuning Example 3B-2" class="two-column-image" />
+                    <div class="carousel-container" style="position: relative; max-width: 65%; margin: 0 auto;">
+                        <button class="carousel-prev" onclick="carouselPrev('3b')" style="position: absolute; left: -30px; top: 50%; transform: translateY(-50%); background: rgba(0,0,0,0.5); color: white; border: none; padding: 10px 14px; font-size: 18px; cursor: pointer; border-radius: 50%; z-index: 10;">
+                            &#10094;
+                        </button>
+                        <div class="carousel-slides" id="carousel-3b" style="display: flex; overflow: hidden;">
+                            <img src="./static/images/finetuning_examples_3B_1.png" alt="Fine-tuning Example 3B-1" class="carousel-slide" style="max-width: 100%; height: auto; flex-shrink: 0;" />
+                            <img src="./static/images/finetuning_examples_3B_2.png" alt="Fine-tuning Example 3B-2" class="carousel-slide" style="max-width: 100%; height: auto; flex-shrink: 0;" />
+                            <img src="./static/images/finetuning_examples_3B_4.png" alt="Fine-tuning Example 3B-4" class="carousel-slide" style="max-width: 100%; height: auto; flex-shrink: 0;" />
+                        </div>
+                        <button class="carousel-next" onclick="carouselNext('3b')" style="position: absolute; right: -30px; top: 50%; transform: translateY(-50%); background: rgba(0,0,0,0.5); color: white; border: none; padding: 10px 14px; font-size: 18px; cursor: pointer; border-radius: 50%; z-index: 10;">
+                            &#10095;
+                        </button>
+                        <div class="carousel-indicators" id="indicators-3b" style="text-align: center; margin-top: 10px;">
+                            <span class="indicator active" onclick="goToSlide('3b', 0)" style="display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: #333; margin: 0 4px; cursor: pointer;"></span>
+                            <span class="indicator" onclick="goToSlide('3b', 1)" style="display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: #ccc; margin: 0 4px; cursor: pointer;"></span>
+                            <span class="indicator" onclick="goToSlide('3b', 2)" style="display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: #ccc; margin: 0 4px; cursor: pointer;"></span>
+                        </div>
+                    </div>
                 </div>
             </div>
 
@@ -951,10 +966,26 @@
             </div>
             <div class="columns is-centered has-text-centered">
                 <div class="column">
-                    <img src="./static/images/finetuning_examples_7B_1.png" alt="Fine-tuning Example 7B-1" class="two-column-image" />
-                    <img src="./static/images/finetuning_examples_7B_2.png" alt="Fine-tuning Example 7B-2" class="two-column-image" />
-                    <img src="./static/images/finetuning_examples_7B_3.png" alt="Fine-tuning Example 7B-3" class="two-column-image" />
-                    <img src="./static/images/finetuning_examples_7B_4.png" alt="Fine-tuning Example 7B-4" class="two-column-image" />
+                    <div class="carousel-container" style="position: relative; max-width: 65%; margin: 0 auto;">
+                        <button class="carousel-prev" onclick="carouselPrev('7b')" style="position: absolute; left: -30px; top: 50%; transform: translateY(-50%); background: rgba(0,0,0,0.5); color: white; border: none; padding: 10px 14px; font-size: 18px; cursor: pointer; border-radius: 50%; z-index: 10;">
+                            &#10094;
+                        </button>
+                        <div class="carousel-slides" id="carousel-7b" style="display: flex; overflow: hidden;">
+                            <img src="./static/images/finetuning_examples_7B_1.png" alt="Fine-tuning Example 7B-1" class="carousel-slide" style="max-width: 100%; height: auto; flex-shrink: 0;" />
+                            <img src="./static/images/finetuning_examples_7B_2.png" alt="Fine-tuning Example 7B-2" class="carousel-slide" style="max-width: 100%; height: auto; flex-shrink: 0;" />
+                            <img src="./static/images/finetuning_examples_7B_3.png" alt="Fine-tuning Example 7B-3" class="carousel-slide" style="max-width: 100%; height: auto; flex-shrink: 0;" />
+                            <img src="./static/images/finetuning_examples_7B_4.png" alt="Fine-tuning Example 7B-4" class="carousel-slide" style="max-width: 100%; height: auto; flex-shrink: 0;" />
+                        </div>
+                        <button class="carousel-next" onclick="carouselNext('7b')" style="position: absolute; right: -30px; top: 50%; transform: translateY(-50%); background: rgba(0,0,0,0.5); color: white; border: none; padding: 10px 14px; font-size: 18px; cursor: pointer; border-radius: 50%; z-index: 10;">
+                            &#10095;
+                        </button>
+                        <div class="carousel-indicators" id="indicators-7b" style="text-align: center; margin-top: 10px;">
+                            <span class="indicator active" onclick="goToSlide('7b', 0)" style="display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: #333; margin: 0 4px; cursor: pointer;"></span>
+                            <span class="indicator" onclick="goToSlide('7b', 1)" style="display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: #ccc; margin: 0 4px; cursor: pointer;"></span>
+                            <span class="indicator" onclick="goToSlide('7b', 2)" style="display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: #ccc; margin: 0 4px; cursor: pointer;"></span>
+                            <span class="indicator" onclick="goToSlide('7b', 3)" style="display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: #ccc; margin: 0 4px; cursor: pointer;"></span>
+                        </div>
+                    </div>
                 </div>
             </div>
 
@@ -981,6 +1012,55 @@
 }</code></pre>
         </div>
     </section>
+
+    <script>
+        const carousels = {};
+        
+        function initCarousel(id) {
+            const container = document.getElementById('carousel-' + id);
+            if (!container) return;
+            const slides = container.querySelectorAll('.carousel-slide');
+            carousels[id] = { currentIndex: 0, total: slides.length };
+        }
+        
+        function carouselPrev(id) {
+            if (!carousels[id]) initCarousel(id);
+            const data = carousels[id];
+            data.currentIndex = (data.currentIndex - 1 + data.total) % data.total;
+            updateCarousel(id, data.currentIndex);
+        }
+        
+        function carouselNext(id) {
+            if (!carousels[id]) initCarousel(id);
+            const data = carousels[id];
+            data.currentIndex = (data.currentIndex + 1) % data.total;
+            updateCarousel(id, data.currentIndex);
+        }
+        
+        function goToSlide(id, index) {
+            if (!carousels[id]) initCarousel(id);
+            carousels[id].currentIndex = index;
+            updateCarousel(id, index);
+        }
+        
+        function updateCarousel(id, index) {
+            const container = document.getElementById('carousel-' + id);
+            const indicators = document.getElementById('indicators-' + id);
+            if (!container || !indicators) return;
+            
+            const slideWidth = container.offsetWidth;
+            container.scrollTo({ left: slideWidth * index, behavior: 'smooth' });
+            
+            indicators.querySelectorAll('.indicator').forEach((ind, i) => {
+                ind.style.background = i === index ? '#333' : '#ccc';
+            });
+        }
+        
+        document.addEventListener('DOMContentLoaded', () => {
+            initCarousel('3b');
+            initCarousel('7b');
+        });
+    </script>
 </body>
 
 <script src="./static/js/index.js"></script>
