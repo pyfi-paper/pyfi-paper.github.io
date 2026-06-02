@@ -13,7 +13,7 @@
 
 .title.is-1 {
   width: 130%; /* 或者您可以设置一个更大的百分比 */
-  font-size: 3.4rem;
+  font-size: 2.4rem;
   margin: 0 auto;
   margin-left: -15%;  /* 通过设置负的左边距来向左偏移 */
 }
